@@ -1,0 +1,12 @@
+{
+  "domain": "flo",
+  "name": "Flo",
+  "codeowners": ["@scarpedon"],
+  "config_flow": true,
+  "documentation": "https://github.com/scarpedon/ha-flo-multi",
+  "integration_type": "hub",
+  "iot_class": "cloud_polling",
+  "loggers": ["aioflo"],
+  "requirements": ["aioflo==2021.11.0"],
+  "version": "1.0.0"
+}
